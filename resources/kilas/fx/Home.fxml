@@ -11,7 +11,7 @@
         <Label text="Ambil foto, pilih bingkai, lalu unduh hasilnya lewat kode QR."
                styleClass="intro" wrapText="true"/>
         <HBox alignment="CENTER" spacing="12">
-            <Button text="Mulai sesi foto" styleClass="primary" onAction="#begin"/>
+            <Button text="Mulai Sesi Foto gas" styleClass="primary" onAction="#begin"/>
             <Button text="Cara Kerja" styleClass="secondary" onAction="#openGuide"/>
         </HBox>
     </VBox>
