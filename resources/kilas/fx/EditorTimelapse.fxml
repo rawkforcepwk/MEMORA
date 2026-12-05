@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<VBox xmlns:fx="http://javafx.com/fxml/1" styleClass="editor-fields" spacing="12">
+    <Label text="Kecepatan (×)" styleClass="editor-heading" labelFor="${speed}"/>
+    <ComboBox fx:id="speed"/>
+    <Label fx:id="frameNumber"/>
+    <HBox spacing="8">
+        <Button text="Sebelumnya" styleClass="secondary" HBox.hgrow="ALWAYS" onAction="#previousFrame"/>
+        <Button text="Berikutnya" styleClass="secondary" HBox.hgrow="ALWAYS" onAction="#nextFrame"/>
+    </HBox>
+    <Button fx:id="play" text="Putar" styleClass="primary" onAction="#togglePlayback"/>
+    <Label text="Setiap frame menampilkan satu foto dari sesi ini." styleClass="muted" wrapText="true"/>
+</VBox>

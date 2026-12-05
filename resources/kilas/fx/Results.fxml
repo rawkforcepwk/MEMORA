@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.*?>
+<BorderPane xmlns:fx="http://javafx.com/fxml/1" styleClass="results-page">
+    <right>
+        <ScrollPane fitToWidth="true" hbarPolicy="NEVER" prefWidth="358" styleClass="result-scroll">
+            <VBox spacing="12" alignment="TOP_CENTER" styleClass="panel,result-card">
+                <Label text="Unduh ke ponsel" styleClass="section-title"/>
+                <Label text="Sambungkan ponsel ke jaringan yang sama, lalu pindai kode QR." wrapText="true"
+                       textAlignment="CENTER" styleClass="muted"/>
+                <ImageView fx:id="qr" fitWidth="208" fitHeight="208" preserveRatio="true" smooth="false"
+                           accessibleText="QR unduhan hasil MEMORA"/>
+                <TextField fx:id="address" editable="false" promptText="Alamat unduhan lokal"/>
+                <Button fx:id="retry" text="Coba QR lagi" onAction="#share" styleClass="secondary"/>
+                <Label text="Foto PNG · GIF · Timelapse MP4" styleClass="muted"/>
+                <Label fx:id="motion" wrapText="true" styleClass="muted"/>
+                <Button fx:id="save" text="Simpan berkas" onAction="#save" styleClass="primary" maxWidth="Infinity"/>
+                <Button fx:id="publish" text="Tampilkan di galeri" onAction="#publish" styleClass="secondary" maxWidth="Infinity"/>
+                <Label fx:id="status" wrapText="true" textAlignment="CENTER" styleClass="muted"/>
+            </VBox>
+        </ScrollPane>
+    </right>
+</BorderPane>

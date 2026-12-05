@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<GridPane xmlns:fx="http://javafx.com/fxml/1" styleClass="capture-settings"
+          stylesheets="@capture.css" hgap="18" vgap="10">
+    <ComboBox fx:id="device" GridPane.columnIndex="1"/>
+    <Label text="Perangkat" labelFor="$device"/>
+    <ComboBox fx:id="driver" GridPane.columnIndex="1" GridPane.rowIndex="1"/>
+    <Label text="Driver" labelFor="$driver" GridPane.rowIndex="1"/>
+    <ComboBox fx:id="resolution" GridPane.columnIndex="1" GridPane.rowIndex="2"/>
+    <Label text="Resolusi" labelFor="$resolution" GridPane.rowIndex="2"/>
+    <ComboBox fx:id="fps" GridPane.columnIndex="1" GridPane.rowIndex="3"/>
+    <Label text="Batas FPS" labelFor="$fps" GridPane.rowIndex="3"/>
+    <ComboBox fx:id="count" GridPane.columnIndex="1" GridPane.rowIndex="4"/>
+    <Label text="Jumlah foto" labelFor="$count" GridPane.rowIndex="4"/>
+    <ComboBox fx:id="delay" GridPane.columnIndex="1" GridPane.rowIndex="5"/>
+    <Label text="Jeda (detik)" labelFor="$delay" GridPane.rowIndex="5"/>
+    <ComboBox fx:id="shot" GridPane.columnIndex="1" GridPane.rowIndex="6"/>
+    <Label text="Foto yang dipilih" labelFor="$shot" GridPane.rowIndex="6"/>
+    <HBox spacing="8" GridPane.rowIndex="7" GridPane.columnSpan="2">
+        <Button fx:id="retake" text="Foto ulang" styleClass="secondary" onAction="#retakePhoto"/>
+        <Button fx:id="reset" text="Kosongkan sesi" styleClass="secondary" onAction="#confirmClear"/>
+    </HBox>
+    <Label fx:id="quality" styleClass="muted" GridPane.rowIndex="8" GridPane.columnSpan="2"/>
+    <Button text="Pakai kamera HP" styleClass="secondary" onAction="#showPhoneHelp"
+            GridPane.rowIndex="9" GridPane.columnSpan="2"/>
+</GridPane>

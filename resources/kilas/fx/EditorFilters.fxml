@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.VBox?>
+<VBox xmlns:fx="http://javafx.com/fxml/1" styleClass="editor-fields" spacing="12">
+    <Label text="Pilih slot foto" styleClass="editor-heading" labelFor="${slots}"/>
+    <ComboBox fx:id="slots"/>
+    <Label text="Filter foto" labelFor="${filters}"/>
+    <ComboBox fx:id="filters"/>
+    <Button text="Terapkan ke semua" styleClass="primary" onAction="#applyToAll"/>
+    <Label text="Setiap foto dapat memakai filter berbeda." styleClass="muted" wrapText="true"/>
+</VBox>

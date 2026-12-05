@@ -1,0 +1,11 @@
+.capture-settings { -fx-padding: 14; }
+.capture-settings .combo-box { -fx-pref-width: 190; }
+.camera-display #flash { -fx-fill: white; -fx-arc-width: 16; -fx-arc-height: 16; }
+.capture-sidebar .thumbnail {
+    -fx-content-display: top;
+    -fx-padding: 4 3;
+    -fx-background-color: #e5eee8;
+    -fx-text-fill: #07523f;
+}
+.capture-sidebar .thumbnail:hover { -fx-background-color: #d0e7da; }
+.capture-sidebar .thumbnail:selected { -fx-background-color: #07523f; -fx-text-fill: white; }

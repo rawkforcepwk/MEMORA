@@ -1,0 +1,13 @@
+<component name="libraryTable">
+  <library name="memora-javafx">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/.deps/javafx-base-21.0.11-win.jar!/" />
+      <root url="jar://$PROJECT_DIR$/.deps/javafx-graphics-21.0.11-win.jar!/" />
+      <root url="jar://$PROJECT_DIR$/.deps/javafx-controls-21.0.11-win.jar!/" />
+      <root url="jar://$PROJECT_DIR$/.deps/javafx-fxml-21.0.11-win.jar!/" />
+      <root url="jar://$PROJECT_DIR$/.deps/javafx-swing-21.0.11-win.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

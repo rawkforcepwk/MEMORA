@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.VBox?>
+<VBox xmlns:fx="http://javafx.com/fxml/1" styleClass="editor-fields" spacing="12">
+    <Label fx:id="frameInfo" styleClass="editor-heading"/>
+    <Label fx:id="frameName" wrapText="true" styleClass="muted"/>
+    <VBox fx:id="themes" spacing="8"/>
+    <Separator/>
+    <Label text="Bingkai sendiri" styleClass="editor-heading"/>
+    <Label fx:id="frameHint" wrapText="true" styleClass="muted"/>
+    <Button fx:id="importButton" text="Impor PNG" styleClass="primary" onAction="#chooseFrame"/>
+    <Button text="Simpan template" styleClass="secondary" onAction="#saveTemplate"/>
+</VBox>

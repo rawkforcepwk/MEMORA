@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.layout.BorderPane?>
+<BorderPane xmlns:fx="http://javafx.com/fxml/1" styleClass="editor-page" stylesheets="@editor.css">
+    <!-- The controller draws the photo and its selectable slot outline in the center. -->
+    <right>
+        <ScrollPane fx:id="tools" styleClass="editor-controls" fitToWidth="true"
+                    minWidth="306" maxWidth="408" hbarPolicy="NEVER">
+            <BorderPane.margin><Insets left="16"/></BorderPane.margin>
+        </ScrollPane>
+    </right>
+</BorderPane>

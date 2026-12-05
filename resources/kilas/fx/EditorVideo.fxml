@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.VBox?>
+<VBox xmlns:fx="http://javafx.com/fxml/1" styleClass="editor-fields" spacing="12">
+    <Label text="Filter animasi" styleClass="editor-heading" labelFor="${filters}"/>
+    <ComboBox fx:id="filters"/>
+    <Button fx:id="play" text="Putar GIF" styleClass="primary" onAction="#togglePlayback"/>
+    <Label text="GIF memutar dua detik sebelum setiap jepretan. Filter ini juga berlaku pada video bingkai MP4. Foto impor tetap diam."
+           styleClass="muted" wrapText="true"/>
+</VBox>

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.shape.SVGPath?>
+<BorderPane xmlns:fx="http://javafx.com/fxml/1" styleClass="shell">
+    <top>
+        <HBox alignment="CENTER_LEFT" spacing="32" styleClass="top-bar">
+            <ImageView fitWidth="152" fitHeight="42" preserveRatio="true" accessibleText="MEMORA Studio">
+                <image><Image url="@../assets/memora-studio.png"/></image>
+            </ImageView>
+            <Label fx:id="title" styleClass="page-title"/>
+        </HBox>
+    </top>
+    <left>
+        <VBox fx:id="sidebar" styleClass="sidebar" prefWidth="208" minWidth="0" spacing="6">
+            <Button fx:id="menu" text="Ringkas menu" onAction="#toggle" styleClass="nav-button,menu-toggle">
+                <graphic><SVGPath content="M1 4 H21 M1 11 H21 M1 18 H21" styleClass="menu-icon"/></graphic>
+            </Button>
+            <Button text="Beranda" userData="Home" onAction="#navigate" styleClass="nav-button">
+                <graphic><ImageView fitWidth="22" fitHeight="22" preserveRatio="true">
+                    <image><Image url="@../assets/home.png"/></image>
+                </ImageView></graphic>
+            </Button>
+            <Button text="Bingkai" userData="Frames" onAction="#navigate" styleClass="nav-button">
+                <graphic><ImageView fitWidth="22" fitHeight="22" preserveRatio="true">
+                    <image><Image url="@../assets/frames.png"/></image>
+                </ImageView></graphic>
+            </Button>
+            <Button text="Galeri" userData="Gallery" onAction="#navigate" styleClass="nav-button">
+                <graphic><ImageView fitWidth="22" fitHeight="22" preserveRatio="true">
+                    <image><Image url="@../assets/gallery.png"/></image>
+                </ImageView></graphic>
+            </Button>
+            <Button text="Cara Kerja" userData="Guide" onAction="#navigate" styleClass="nav-button">
+                <graphic><Label text="?" styleClass="help-icon"/></graphic>
+            </Button>
+        </VBox>
+    </left>
+    <center><StackPane fx:id="body" styleClass="body" minWidth="0" minHeight="0"/></center>
+    <bottom>
+        <HBox fx:id="footer" alignment="CENTER_LEFT" spacing="12" styleClass="flow-footer">
+            <Button fx:id="back" text="Kembali" styleClass="secondary"/>
+            <Region HBox.hgrow="ALWAYS"/>
+            <Button fx:id="next" text="Lanjutkan" styleClass="primary"/>
+        </HBox>
+    </bottom>
+</BorderPane>

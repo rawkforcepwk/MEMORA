@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.shape.Rectangle?>
+
+<HBox xmlns:fx="http://javafx.com/fxml/1" fx:id="captureRoot" spacing="18"
+      styleClass="capture-screen" stylesheets="@capture.css">
+    <VBox spacing="12" minWidth="0" HBox.hgrow="ALWAYS" styleClass="surface, capture-station">
+        <HBox spacing="8" alignment="CENTER_LEFT">
+            <Button fx:id="openFrame" text="Pilih bingkai" styleClass="secondary"/>
+            <Button fx:id="camera" text="Nyalakan kamera" styleClass="secondary" onAction="#toggleCamera"/>
+            <Button fx:id="importButton" text="Impor foto" styleClass="secondary" onAction="#choosePhotos"/>
+        </HBox>
+        <StackPane fx:id="cameraDisplay" styleClass="preview, camera-display" VBox.vgrow="ALWAYS"
+                   minWidth="0" minHeight="140" prefHeight="140">
+            <ImageView fx:id="live" preserveRatio="true" fitWidth="${cameraDisplay.width - 24}"
+                       fitHeight="${cameraDisplay.height - 24}"/>
+            <Label fx:id="placeholder" text="Nyalakan kamera atau impor foto" styleClass="capture-placeholder"/>
+            <Label fx:id="countdown" visible="false" mouseTransparent="true" styleClass="capture-countdown"/>
+            <Rectangle fx:id="flash" width="${cameraDisplay.width}" height="${cameraDisplay.height}"
+                       managed="false" mouseTransparent="true" opacity="0"/>
+        </StackPane>
+        <HBox spacing="10" alignment="CENTER">
+            <Button fx:id="settingsButton" text="Pengaturan" styleClass="secondary" onAction="#showSettings"/>
+            <Region HBox.hgrow="ALWAYS"/>
+            <Label fx:id="tally" styleClass="capture-tally"/>
+            <Region HBox.hgrow="ALWAYS"/>
+            <Button fx:id="shoot" text="Ambil foto" styleClass="primary" onAction="#takePhoto"/>
+            <Button fx:id="nextButton" text="Lanjutkan" styleClass="primary"/>
+        </HBox>
+        <Label fx:id="status" wrapText="true" styleClass="muted"/>
+    </VBox>
+    <VBox spacing="11" minWidth="276" prefWidth="${captureRoot.width * 0.28}" maxWidth="440"
+          styleClass="surface, capture-sidebar">
+        <Label text="Pratinjau bingkai" styleClass="section-title"/>
+        <StackPane fx:id="draft" styleClass="preview, frame-display" VBox.vgrow="ALWAYS"
+                   minWidth="0" minHeight="140" prefHeight="140">
+            <ImageView fx:id="frame" preserveRatio="true" fitWidth="${draft.width - 24}" fitHeight="${draft.height - 24}"/>
+        </StackPane>
+        <HBox fx:id="thumbnails" alignment="CENTER" spacing="4"/>
+    </VBox>
+</HBox>

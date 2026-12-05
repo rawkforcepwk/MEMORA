@@ -1,0 +1,78 @@
+.page-scroll {
+    -fx-background-color: transparent;
+    -fx-background-insets: 0;
+    -fx-padding: 0;
+}
+.page-scroll .home-section { -fx-padding: 24; }
+
+.page-scroll .home-hero, .page-scroll .guide-card, .page-scroll .empty-state,
+.page-scroll .tile-card {
+    -fx-background-color: #fffdfa;
+    -fx-border-color: #e5dcd6;
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+}
+.page-scroll .home-hero {
+    -fx-background-color: #fff2f5;
+    -fx-border-color: #ecd6df;
+    -fx-min-height: 300;
+    -fx-padding: 32;
+}
+.page-scroll .intro {
+    -fx-text-fill: #3f514a;
+    -fx-text-alignment: center;
+    -fx-font-size: 16;
+}
+.page-scroll .home-hero .button {
+    -fx-font-size: 16;
+    -fx-padding: 12 22;
+}
+.page-scroll .team-card {
+    -fx-background-color: #005e4b;
+    -fx-background-radius: 8;
+    -fx-text-fill: #fffafc;
+    -fx-font-weight: bold;
+    -fx-alignment: center;
+    -fx-text-alignment: center;
+    -fx-padding: 12;
+    -fx-max-width: infinity;
+    -fx-min-height: 84;
+}
+
+.page-scroll .section-caption { -fx-text-fill: #375247; }
+.page-scroll .guide-card, .page-scroll .empty-state {
+    -fx-padding: 18;
+    -fx-min-height: 148;
+}
+.page-scroll .guide-number {
+    -fx-text-fill: #ab074c;
+    -fx-font-weight: bold;
+}
+.page-scroll .card-title {
+    -fx-text-fill: #192c25;
+    -fx-font-size: 16;
+    -fx-font-weight: bold;
+}
+.page-scroll .tile-caption {
+    -fx-text-fill: #436057;
+    -fx-font-size: 13;
+    -fx-font-weight: normal;
+}
+.page-scroll .tile-card {
+    -fx-padding: 10 10 14;
+    -fx-alignment: top-center;
+    -fx-pref-height: 260;
+    -fx-max-height: 260;
+    -fx-min-width: 0;
+    -fx-max-width: infinity;
+}
+.page-scroll .tile-card:hover, .page-scroll .tile-card:focused {
+    -fx-border-color: #ab074c;
+    -fx-background-color: #fff;
+}
+.page-scroll .tile-preview {
+    -fx-background-color: #f6eeee;
+    -fx-background-radius: 6;
+    -fx-pref-height: 176;
+}
+.page-scroll .empty-state { -fx-min-height: 220; }

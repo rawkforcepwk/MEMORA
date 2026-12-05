@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml/1" styleClass="home-section" spacing="16">
+    <HBox spacing="12" alignment="CENTER_LEFT">
+        <Label text="Pilih desain atau tambahkan bingkai PNG transparan dengan 3–5 slot foto."
+               styleClass="section-caption" wrapText="true" HBox.hgrow="ALWAYS" maxWidth="Infinity"/>
+        <Button fx:id="add" text="+ Tambah bingkai" styleClass="primary" onAction="#importFrame"/>
+    </HBox>
+    <Label fx:id="state" styleClass="section-caption" wrapText="true" visible="false" managed="${state.visible}"/>
+    <TilePane fx:id="thumbnails" hgap="16" vgap="16"/>
+</VBox>

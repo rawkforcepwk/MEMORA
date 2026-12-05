@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<VBox xmlns:fx="http://javafx.com/fxml/1" styleClass="editor-fields" spacing="12">
+    <Label text="Pilih slot foto" styleClass="editor-heading" labelFor="${slots}"/>
+    <ComboBox fx:id="slots"/>
+    <Label text="Kamu juga bisa memilih foto langsung di pratinjau." styleClass="muted" wrapText="true"/>
+    <Label fx:id="xLabel" labelFor="${x}"/>
+    <Slider fx:id="x" min="-60" max="60" blockIncrement="1"/>
+    <Label fx:id="yLabel" labelFor="${y}"/>
+    <Slider fx:id="y" min="-60" max="60" blockIncrement="1"/>
+    <Label fx:id="zoomLabel" labelFor="${zoom}"/>
+    <Slider fx:id="zoom" min="100" max="250" blockIncrement="1"/>
+    <Label fx:id="angleLabel" labelFor="${angle}"/>
+    <Slider fx:id="angle" min="-180" max="180" blockIncrement="1"/>
+    <FlowPane hgap="12" vgap="8">
+        <CheckBox fx:id="flipX" text="Balik horizontal" onAction="#updatePlacement"/>
+        <CheckBox fx:id="flipY" text="Balik vertikal" onAction="#updatePlacement"/>
+    </FlowPane>
+    <Button text="Reset posisi" styleClass="secondary" onAction="#resetPlacement"/>
+</VBox>

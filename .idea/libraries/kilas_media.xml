@@ -1,0 +1,11 @@
+<component name="libraryTable">
+  <library name="kilas-media">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/.deps/zxing-core-3.5.3.jar!/" />
+      <root url="jar://$PROJECT_DIR$/.deps/jcodec-0.2.5.jar!/" />
+      <root url="jar://$PROJECT_DIR$/.deps/jcodec-javase-0.2.5.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

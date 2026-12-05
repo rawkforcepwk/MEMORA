@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml/1" styleClass="home-section" spacing="16">
+    <HBox spacing="12" alignment="CENTER_LEFT">
+        <Label text="Delapan langkah dari jepretan pertama sampai hasil akhir."
+               styleClass="section-caption" wrapText="true" HBox.hgrow="ALWAYS" maxWidth="Infinity"/>
+        <Button text="Mulai sesi foto" styleClass="primary" onAction="#begin"/>
+    </HBox>
+    <TilePane fx:id="steps" hgap="16" vgap="16" prefColumns="4" styleClass="guide-grid"/>
+</VBox>

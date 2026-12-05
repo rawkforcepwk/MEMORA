@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml/1" styleClass="home-section" spacing="16">
+    <Label text="Hanya foto yang kamu pilih untuk ditampilkan di galeri perangkat ini."
+           styleClass="section-caption" wrapText="true"/>
+    <VBox fx:id="gallery"/>
+    <HBox fx:id="paging" spacing="12" alignment="CENTER_RIGHT" visible="false" managed="${paging.visible}">
+        <Button text="Sebelumnya" fx:id="previous" styleClass="secondary" onAction="#previousPage"/>
+        <Label fx:id="pageNumber" styleClass="section-caption"/>
+        <Button text="Berikutnya" fx:id="next" styleClass="secondary" onAction="#nextPage"/>
+    </HBox>
+</VBox>

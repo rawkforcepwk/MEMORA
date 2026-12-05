@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<StackPane xmlns:fx="http://javafx.com/fxml/1">
+    <VBox styleClass="panel,processing-card" alignment="CENTER" spacing="16" maxWidth="460" maxHeight="-Infinity">
+        <Label fx:id="state" text="Menyiapkan hasil foto" wrapText="true" styleClass="section-title"/>
+        <ProgressBar fx:id="bar" progress="0" maxWidth="Infinity" accessibleText="Kemajuan ekspor"/>
+        <Label fx:id="percent" styleClass="muted"/>
+    </VBox>
+</StackPane>
