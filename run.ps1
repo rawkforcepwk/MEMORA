@@ -6,8 +6,21 @@ param(
 )
 
 $ErrorActionPreference = 'Stop'
-$javac = (Get-Command javac -CommandType Application -ErrorAction SilentlyContinue).Source
-$java = (Get-Command java -CommandType Application -ErrorAction SilentlyContinue).Source
+$javac = $null
+$java = $null
+foreach ($compiler in Get-Command javac -All -CommandType Application -ErrorAction SilentlyContinue) {
+    $runtime = Join-Path (Split-Path -Parent $compiler.Source) 'java.exe'
+    if (!(Test-Path -LiteralPath $runtime -PathType Leaf)) { continue }
+    $version = & {
+        $ErrorActionPreference = 'Continue'
+        & $compiler.Source -version 2>&1 | ForEach-Object { "$_" }
+    }
+    if ("$version" -match '^javac\s+(\d+)\.' -and [int]$Matches[1] -ge 17) {
+        $javac = $compiler.Source
+        $java = $runtime
+        break
+    }
+}
 if (-not $javac -or -not $java) {
     throw 'Pasang JDK 17 atau lebih baru dan tambahkan java serta javac ke PATH.'
 }
